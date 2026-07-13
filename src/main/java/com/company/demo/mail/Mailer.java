@@ -24,6 +24,7 @@ import java.util.List;
 import java.util.Properties;
 import java.util.function.Consumer;
 import lombok.AllArgsConstructor;
+import lombok.Data;
 import org.springframework.stereotype.Component;
 import software.amazon.awssdk.core.SdkBytes;
 import software.amazon.awssdk.services.ses.model.RawMessage;
