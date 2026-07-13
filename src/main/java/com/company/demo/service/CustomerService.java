@@ -41,4 +41,3 @@ import java.util.List;
             return customerRepository.findAll();
         }
     }
-}
