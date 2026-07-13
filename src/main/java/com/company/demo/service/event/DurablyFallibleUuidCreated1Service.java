@@ -5,6 +5,7 @@ import static java.lang.Thread.sleep;
 import com.company.demo.PojaGenerated;
 import com.company.demo.endpoint.event.model.DurablyFallibleUuidCreated1;
 import java.util.function.Consumer;
+
 import lombok.AllArgsConstructor;
 import lombok.SneakyThrows;
 import lombok.extern.slf4j.Slf4j;
